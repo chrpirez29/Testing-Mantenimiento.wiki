@@ -1,4 +1,6 @@
-El mantenimiento está implementado en la rama "mantenimiento" de nuestro proyecto. En esta rama se incluyen también los plugins del apartado de testing.
+El mantenimiento está implementado en la rama "mantenimiento" de nuestro proyecto.
+
+_Nota: En esta rama se incluyen también los plugins del apartado de testing._
 
 Documento que contiene la wiki del Mantenimiento:
 
