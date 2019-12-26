@@ -1,5 +1,5 @@
-Documento que contiene la wiki del Mantenimiento:
+El testing está implementado en la rama "master" de nuestro proyecto.
 
-CLICK AQUÍ
+Documento que contiene la wiki del Testing:
 
-PONER EN MODO VISUALIZACIÓN
+[CLICK AQUÍ](https://docs.google.com/document/d/1DP-TFIGu6wqxxc_fxhdDUhb3-bYgCxXwASRYDAjQztg/edit)
